@@ -1,0 +1,8 @@
+*.json
+*.a
+*vgcore*
+*.o
+*#
+#*
+*~
+tictactoe
